@@ -1,0 +1,29 @@
+# Output files (don't upload actual scraped data)
+newegg_laptops.csv
+newegg_laptops.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ChromeDriver
+chromedriver.exe
+chromedriver
